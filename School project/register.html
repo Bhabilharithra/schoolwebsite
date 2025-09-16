@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="logo-container">
+    <img src="logo.jpg" alt="School logo" class="logo"> 
+  </div>
+
+  <h1>Online Admission Form</h1>
+  <p>Admissions are open for the upcoming academic year. Kindly complete the form with accurate information so we can process your application smoothly.</p>
+  <hr>
+
+  
+  <form id="admissionForm">
+    <table>
+      <tr>
+        <td>Name:</td>
+        <td><input type="text" id="name" placeholder="Enter your name" required></td>
+      </tr>
+      <tr>
+        <td>Age:</td>
+        <td><input type="number" id="age" placeholder="Enter your age" required></td>
+      </tr>
+      <tr>
+        <td>Contact Number:</td>
+        <td><input type="tel" id="contact" placeholder="Enter your number" required></td>
+      </tr>
+      <tr>
+        <td>Email:</td>
+        <td><input type="email" id="email" placeholder="Enter your email" required></td>
+      </tr>
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <label><input type="radio" name="Gender" value="Female"> Female</label>
+          <label><input type="radio" name="Gender" value="Male"> Male</label>
+        </td>
+      </tr>
+    </table>
+    <br>
+    
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+
+  <script src="js.js"></script>
+</body>
+</html>
+
+
+
